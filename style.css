@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdf5e6; 
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.game-container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    display: flex;
+    gap: 30px;
+    width: 750px; 
+    max-width: 95%;
+}
+
+.left-panel {
+    flex: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.right-panel {
+    flex: 1;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+h1 {
+    color: #d32f2f;
+    margin-bottom: 5px;
+}
+
+h2 {
+    color: #ff9800;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.score-board p {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+#score {
+    color: #2e7d32;
+    font-size: 1.8rem;
+}
+
+.aps-text {
+    color: #777;
+    font-size: 1rem !important;
+    margin-bottom: 10px;
+}
+
+.click-area {
+    margin: 20px 0;
+    cursor: pointer;
+    user-select: none; 
+}
+
+#antojito-img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.05s ease-in-out;
+}
+
+.placeholder-img {
+    border: 3px dashed #ccc;
+    background-color: #f9f9f9;
+}
+
+.click-area:active #antojito-img {
+    transform: scale(0.95);
+}
+
+.btn {
+    background-color: #ff9800;
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+    background-color: #f57c00;
+}
+
+.btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.passive-btn {
+    background-color: white;
+    border: 2px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.passive-btn:hover:not(:disabled) {
+    border-color: #4caf50;
+    background-color: #f1f8e9;
+}
+
+.passive-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.passive-name {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.passive-desc {
+    font-size: 0.85rem;
+    color: #666;
+    margin: 4px 0;
+}
+
+.passive-cost {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+.passive-count {
+    align-self: flex-end;
+    background-color: #333;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    margin-top: -20px;
+}

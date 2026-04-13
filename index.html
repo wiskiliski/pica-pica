@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antojitos Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="left-panel">
+            <header>
+                <h1>Antojitos Clicker 🌮</h1>
+                <div class="score-board">
+                    <p>Ajolopesos: $<span id="score">0</span></p>
+                    <p class="aps-text">Por segundo: $<span id="aps">0</span></p>
+                    <p>Nivel Actual: <span id="level-name">Elote en Vaso</span></p>
+                </div>
+            </header>
+
+            <main>
+                <div class="click-area" id="click-area">
+                    <img id="antojito-img" src="" alt="Imagen de Antojito" class="placeholder-img">
+                </div>
+            </main>
+
+            <footer>
+                <button id="upgrade-btn" class="btn" disabled>
+                    Cargando nivel...
+                </button>
+            </footer>
+        </div>
+
+        <div class="right-panel">
+            <h2>Mejoras Automáticas</h2>
+            <div id="upgrades-container">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
